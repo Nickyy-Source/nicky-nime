@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f0e8">
+  <link rel="icon" type="image/png" href="/images/nicky-nime-favicon.png?v=2">
+  <meta property="og:image" content="/images/nicky-nime-header.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="description" content="Temukan anime favoritmu. Jelajahi katalog, cari judul, dan lihat detail anime.">
+  <title>Nicky Nime — Katalog anime</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Nicky Nime beranda"><span class="brand-mark">N</span><span>NICKY<span class="brand-light"> NIME</span></span></a>
+    <nav aria-label="Navigasi utama"><a class="nav-link active" href="#home">Jelajahi</a><a class="nav-link" href="#top">Jelajahi anime</a></nav>
+    <a class="api-credit" href="https://kitsu.io/" target="_blank" rel="noreferrer">DATA OLEH KITSU <span>↗</span></a>
+  </header>
+  <main id="home">
+    <section class="hero">
+      
+      <div class="hero-content"><p class="eyebrow"><span class="live-dot"></span> KATALOG ANIME · JUDUL, GENRE, SINOPSIS</p><h1>Cari cerita<br><span>berikutnya.</span></h1><p class="hero-copy">Cari lewat judul atau genre. Buka detail untuk melihat sinopsis, rating, dan status tayang.</p>
+        <form id="search-form" class="search-bar"><span class="search-icon" aria-hidden="true">⌕</span><input id="search-input" type="search" placeholder="Cari judul anime..." autocomplete="off" aria-label="Cari judul anime"><button type="submit">Cari <span>→</span></button></form>
+        <div class="hero-meta"><span><b>01</b> Cari judul atau genre</span><i></i><span><b>02</b> Buka detail anime</span></div>
+      </div>
+      <div class="hero-note">YOUR NEXT<br>FAVORITE STORY <span>✳</span></div>
+    </section>
+
+    <section class="catalog" id="top">
+      <div class="section-heading"><div><p class="eyebrow section-eyebrow">KATALOG</p><h2 id="section-title">Jelajahi anime <span class="heading-dot">.</span></h2><p id="section-subtitle" class="section-subtitle">Judul populer dari katalog Kitsu.</p></div><div class="heading-side"><span class="result-count" id="result-count">MEMUAT KATALOG</span><button class="refresh-button" id="refresh-button" type="button" aria-label="Muat ulang katalog" title="Muat ulang">↻</button></div></div>
+      <div class="genre-row" id="genre-row" aria-label="Filter genre"><button class="genre-chip selected" data-genre="" type="button">Semua</button><button class="genre-chip" data-genre="action" type="button">Action</button><button class="genre-chip" data-genre="adventure" type="button">Adventure</button><button class="genre-chip" data-genre="comedy" type="button">Comedy</button><button class="genre-chip" data-genre="drama" type="button">Drama</button><button class="genre-chip" data-genre="fantasy" type="button">Fantasy</button><button class="genre-chip" data-genre="romance" type="button">Romance</button><button class="genre-chip" data-genre="sci-fi" type="button">Sci-Fi</button></div>
+      <div class="anime-grid" id="anime-grid" aria-live="polite"></div>
+      <div class="load-more-wrap"><button class="load-more" id="load-more" type="button">Muat lebih banyak <span>↓</span></button></div>
+    </section>
+  </main>
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">N</span><span>NICKY<span class="brand-light"> NIME</span></span></a><span>Katalog publik via Kitsu <span class="heart">♥</span></span><span>DATA DARI KITSU</span></footer>
+  <dialog id="detail-dialog" class="detail-dialog" aria-label="Detail anime"><button class="dialog-close" id="dialog-close" aria-label="Tutup detail">×</button><div id="detail-content"></div></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
